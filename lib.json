@@ -1,0 +1,44 @@
+{
+  "url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/lib.zip",
+  "version": "22.0.4",
+  "app_version": "22.0.4",
+  "ff_version": "56 OB",
+  "server_status": "Connected",
+  "bg_image": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/bg_image.jpg",
+  "enable_video": false,
+  "video_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/background_vido.mp4",
+  "video_version": "5.0.0",
+  "mandatory_transfer": false,
+  "mandatory_transfer_url": "https://www.instagram.com/channel/LjWj4jD1Tk2xVbu5/",
+  "show_message": false,
+  "message_text": "📢 PLEASE PAY ATTENTION!\n\nGHOST BOT X PROXY is currently under maintenance. To avoid repeated questions via email, users are temporarily redirected to our Instagram channel to stay updated with all the latest news and announcements.\n\n📅 Expected release: December 16, 2026, alongside Free Fire OB56.\n\n━━━━━━━━━━━━━━━━━━━━\n\n📢 يرجى الانتباه!\n\nتطبيق GHOST BOT X PROXY تحت الصيانة حالياً. ولتجنب كثرة الأسئلة عبر البريد الإلكتروني، يتم توجيه المستخدمين تلقائياً إلى قناة Instagram لمتابعة جميع الأخبار والتحديثات الجديدة.\n\n📅 موعد الإطلاق المتوقع: 16 ديسمبر 2026 بالتزامن مع تحديث Free Fire OB56.\n\n━━━━━━━━━━━━━━━━━━━━\n\n📢 BHAI LOG, DHYAAN DEIN!\n\nGHOST BOT X PROXY filhaal maintenance mein hai. Email par baar-baar sawaalon se bachne ke liye users ko automatically hamare Instagram channel par redirect kiya ja raha hai, taaki aapko har nayi update aur news mil sake.\n\n📅 Expected Release: 16 December 2026, Free Fire OB56 ke saath.\n\n❤️ Thank you for your support!",
+  "urls": {
+    "redirect": "https://key-ghostbot.vercel.app/",
+    "faq": "https://ghostfree.free.bg/Questions.html",
+    "instagram": "https://key-ghostbot.vercel.app",
+    "activation": "https://key-ghostbot.vercel.app/"
+  },
+  "design": {
+    "app_title": "GHOST BOT",
+    "app_title_color": "#E50914",
+    "app_title_size": 20.0,
+    "badge_text": " X22 ",
+    "badge_color": "#FFFFFF",
+    "badge_size": 16.0,
+    "version_text": "Version X 20 (Stable)",
+    "version_color": "#444444",
+    "version_size": 10.0
+  },
+  "mandatory_update": {
+    "version": "1.0.9",
+    "apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/app-release.apk",
+    "fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
+    "changelog": "إضافة جديدة وتحديثات أداء\n• رفع أمان واستقرار التطبيق"
+  },
+  "nermoro_update": {
+    "nermoro_apk": "2.0.18",
+    "nermoro_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/app-release.apk",
+    "nermoro_fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostbot2027@main/app-release.apk",
+    "nermoro_changelog": "• Major security improvements and performance updates."
+  }
+}
